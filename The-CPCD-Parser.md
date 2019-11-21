@@ -10,9 +10,13 @@ The source code can be downloaded as follows:
 git clone https://github.com/ESCOMP/PhysicalConstantsDictionary.git
 ```
 
-A custom distribution for the yaml-cpp library (version 0.6.2) using a standard GNU build system is available [here](https://github.com/NESII/yaml-cpp). To build yaml-cpp, just type:
+The yaml-cpp library uses CMake to support cross-platform building. A custom distribution for the yaml-cpp library (version 0.6.2) using the standard GNU build system is available [here](https://github.com/NESII/yaml-cpp/tree/gnu_autotools). 
+
+To download and build yaml-cpp, just follow the step below:
 
 ```
+git clone -b gnu_autotools https://github.com/NESII/yaml-cpp.git
+cd yaml-cpp
 ./configure --prefix=<your_yamlcpp_installation_path>
 make
 make install
