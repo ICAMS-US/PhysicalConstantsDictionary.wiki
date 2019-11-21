@@ -10,6 +10,14 @@ The source code can be downloaded as follows:
 git clone https://github.com/ESCOMP/PhysicalConstantsDictionary.git
 ```
 
+A custom distribution for the yaml-cpp library (version 0.6.2) using a standard GNU build system is available [here](https://github.com/NESII/yaml-cpp). To build yaml-cpp, just type:
+
+```
+./configure --prefix=<your_yamlcpp_installation_path>
+make
+make install
+```
+
 ### Building the CPCD parser
 The CPCD parser uses a standard GNU build system. To build this package on a given platform, the `configure` script needs to be run first:
 
